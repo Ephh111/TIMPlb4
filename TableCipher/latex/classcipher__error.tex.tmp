@@ -1,0 +1,36 @@
+\doxysection{Класс cipher\+\_\+error}
+\hypertarget{classcipher__error}{}\label{classcipher__error}\index{cipher\_error@{cipher\_error}}
+
+
+Класс для выброса исключений при ошибках шифрования.  
+
+
+
+
+{\ttfamily \#include $<$transposition\+Cipher.\+h$>$}
+
+
+
+Граф наследования\+:cipher\+\_\+error\+:
+% FIG 0
+
+
+Граф связей класса cipher\+\_\+error\+:
+% FIG 1
+\doxysubsubsection*{Открытые члены}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{classcipher__error_aac662e216a84bfeb873303c7b88d029e}\label{classcipher__error_aac662e216a84bfeb873303c7b88d029e} 
+{\bfseries cipher\+\_\+error} (const std\+::string \&what\+\_\+arg)
+\begin{DoxyCompactList}\small\item\em Конструктор ошибки (std\+::string) \end{DoxyCompactList}\item 
+\Hypertarget{classcipher__error_a18cf27d9c2cd2538d3cb8f17e9a55f3e}\label{classcipher__error_a18cf27d9c2cd2538d3cb8f17e9a55f3e} 
+{\bfseries cipher\+\_\+error} (const char \texorpdfstring{$\ast$}{*}what\+\_\+arg)
+\begin{DoxyCompactList}\small\item\em Конструктор ошибки (C-\/строка) \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Подробное описание}
+Класс для выброса исключений при ошибках шифрования. 
+
+Объявления и описания членов класса находятся в файле\+:\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{transpositionCipher_8h}{transposition\+Cipher.\+h}}\end{DoxyCompactItemize}

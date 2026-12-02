@@ -1,0 +1,46 @@
+\begin{theindex}
+
+  \item {cipher\_error}, \hyperpage{7}
+
+  \indexspace
+
+  \item {decrypt}
+    \subitem {transpositionCipher}, \hyperpage{8}
+
+  \indexspace
+
+  \item {encrypt}
+    \subitem {transpositionCipher}, \hyperpage{9}
+
+  \indexspace
+
+  \item {getValidCipherText}
+    \subitem {transpositionCipher}, \hyperpage{10}
+  \item {getValidOpenText}
+    \subitem {transpositionCipher}, \hyperpage{11}
+
+  \indexspace
+
+  \item {main}
+    \subitem {main.cpp}, \hyperpage{13}
+  \item {main.cpp}, \hyperpage{13}
+    \subitem {main}, \hyperpage{13}
+    \subitem {proverka}, \hyperpage{13}
+
+  \indexspace
+
+  \item {proverka}
+    \subitem {main.cpp}, \hyperpage{13}
+
+  \indexspace
+
+  \item {transpositionCipher}, \hyperpage{7}
+    \subitem {decrypt}, \hyperpage{8}
+    \subitem {encrypt}, \hyperpage{9}
+    \subitem {getValidCipherText}, \hyperpage{10}
+    \subitem {getValidOpenText}, \hyperpage{11}
+    \subitem {transpositionCipher}, \hyperpage{8}
+  \item {transpositionCipher.cpp}, \hyperpage{14}
+  \item {transpositionCipher.h}, \hyperpage{14}
+
+\end{theindex}

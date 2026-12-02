@@ -1,0 +1,59 @@
+\doxysection{Файл main.\+cpp}
+\hypertarget{main_8cpp}{}\label{main_8cpp}\index{main.cpp@{main.cpp}}
+
+
+Главный файл. Тестирует шифр перестановки.  
+
+
+{\ttfamily \#include $<$iostream$>$}\newline
+{\ttfamily \#include $<$clocale$>$}\newline
+{\ttfamily \#include "{}transposition\+Cipher.\+h"{}}\newline
+Граф включаемых заголовочных файлов для main.\+cpp\+:
+% FIG 0
+\doxysubsubsection*{Функции}
+\begin{DoxyCompactItemize}
+\item 
+void \mbox{\hyperlink{main_8cpp_a80e1a4ab3452d81eb8c896622c3a177c}{proverka}} (const wstring \&Text, int key, bool destruct\+Cipher\+Text=false)
+\begin{DoxyCompactList}\small\item\em Функция для тестирования шифра. \end{DoxyCompactList}\item 
+int \mbox{\hyperlink{main_8cpp_ae66f6b31b5ad750f1fe042a706a4e3d4}{main}} ()
+\begin{DoxyCompactList}\small\item\em Точка входа в программу. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Подробное описание}
+Главный файл. Тестирует шифр перестановки. 
+
+
+
+\doxysubsection{Функции}
+\Hypertarget{main_8cpp_ae66f6b31b5ad750f1fe042a706a4e3d4}\label{main_8cpp_ae66f6b31b5ad750f1fe042a706a4e3d4} 
+\index{main.cpp@{main.cpp}!main@{main}}
+\index{main@{main}!main.cpp@{main.cpp}}
+\doxysubsubsection{\texorpdfstring{main()}{main()}}
+{\footnotesize\ttfamily int main (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Точка входа в программу. 
+
+\begin{DoxyReturn}{Возвращает}
+Код возврата. 
+\end{DoxyReturn}
+\Hypertarget{main_8cpp_a80e1a4ab3452d81eb8c896622c3a177c}\label{main_8cpp_a80e1a4ab3452d81eb8c896622c3a177c} 
+\index{main.cpp@{main.cpp}!proverka@{proverka}}
+\index{proverka@{proverka}!main.cpp@{main.cpp}}
+\doxysubsubsection{\texorpdfstring{proverka()}{proverka()}}
+{\footnotesize\ttfamily void proverka (\begin{DoxyParamCaption}\item[{const wstring \&}]{Text,  }\item[{int}]{key,  }\item[{bool}]{destruct\+Cipher\+Text = {\ttfamily false} }\end{DoxyParamCaption})}
+
+
+
+Функция для тестирования шифра. 
+
+
+\begin{DoxyParams}{Аргументы}
+{\em Text} & Открытый текст. \\
+\hline
+{\em key} & Ключ (целое число). \\
+\hline
+{\em destruct\+Cipher\+Text} & Флаг для намеренного искажения шифротекста. \\
+\hline
+\end{DoxyParams}

@@ -1,0 +1,237 @@
+\doxysection{Класс transposition\+Cipher}
+\hypertarget{classtranspositionCipher}{}\label{classtranspositionCipher}\index{transpositionCipher@{transpositionCipher}}
+
+
+Класс шифра перестановки.  
+
+
+
+
+{\ttfamily \#include $<$transposition\+Cipher.\+h$>$}
+
+\doxysubsubsection*{Открытые члены}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{classtranspositionCipher_a84a88475b9830e870ef97eb6ad67a147}\label{classtranspositionCipher_a84a88475b9830e870ef97eb6ad67a147} 
+{\bfseries transposition\+Cipher} ()=delete
+\begin{DoxyCompactList}\small\item\em Запрет конструктора по умолчанию \end{DoxyCompactList}\item 
+\mbox{\hyperlink{classtranspositionCipher_ae01279e3fc32cce76e9f23cec573db49}{transposition\+Cipher}} (int skey)
+\begin{DoxyCompactList}\small\item\em Конструктор с ключом. \end{DoxyCompactList}\item 
+std\+::wstring \mbox{\hyperlink{classtranspositionCipher_a922e21c9b2a16ac2ba41d04038a9f3ad}{encrypt}} (const std\+::wstring \&open\+\_\+text)
+\begin{DoxyCompactList}\small\item\em Зашифровать текст. \end{DoxyCompactList}\item 
+std\+::wstring \mbox{\hyperlink{classtranspositionCipher_a4e96038dc79648b17ae291e4b89dadb8}{decrypt}} (const std\+::wstring \&cipher\+\_\+text)
+\begin{DoxyCompactList}\small\item\em Расшифровать текст. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Закрытые члены}
+\begin{DoxyCompactItemize}
+\item 
+std\+::wstring \mbox{\hyperlink{classtranspositionCipher_a37a82ddea8269cb209ef4652c299b85a}{get\+Valid\+Open\+Text}} (const std\+::wstring \&s)
+\begin{DoxyCompactList}\small\item\em Проверка и нормализация открытого текста. \end{DoxyCompactList}\item 
+std\+::wstring \mbox{\hyperlink{classtranspositionCipher_a4f7bc097592cb7519ebd3e82b2ca6b48}{get\+Valid\+Cipher\+Text}} (const std\+::wstring \&s)
+\begin{DoxyCompactList}\small\item\em Проверка шифротекста. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Закрытые данные}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{classtranspositionCipher_a1a4fd35c6933eff3ee2aca05c27958c7}\label{classtranspositionCipher_a1a4fd35c6933eff3ee2aca05c27958c7} 
+int {\bfseries key}
+\begin{DoxyCompactList}\small\item\em Ключ шифрования (размер таблицы) \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Подробное описание}
+Класс шифра перестановки. 
+
+Ключ (целое число) задается в конструкторе. Шифрование выполняется путем записи текста в таблицу и чтения по столбцам снизу вверх. 
+
+\doxysubsection{Конструктор(ы)}
+\Hypertarget{classtranspositionCipher_ae01279e3fc32cce76e9f23cec573db49}\label{classtranspositionCipher_ae01279e3fc32cce76e9f23cec573db49} 
+\index{transpositionCipher@{transpositionCipher}!transpositionCipher@{transpositionCipher}}
+\index{transpositionCipher@{transpositionCipher}!transpositionCipher@{transpositionCipher}}
+\doxysubsubsection{\texorpdfstring{transpositionCipher()}{transpositionCipher()}}
+{\footnotesize\ttfamily transposition\+Cipher\+::transposition\+Cipher (\begin{DoxyParamCaption}\item[{int}]{skey }\end{DoxyParamCaption})}
+
+
+
+Конструктор с ключом. 
+
+Конструктор класса \doxylink{classtranspositionCipher}{transposition\+Cipher}.
+
+
+\begin{DoxyParams}{Аргументы}
+{\em skey} & Ключ шифрования (целое число \texorpdfstring{$>$}{>} 1). \\
+\hline
+\end{DoxyParams}
+
+\begin{DoxyExceptions}{Исключения}
+{\em \doxylink{classcipher__error}{cipher\+\_\+error}} & Если ключ \texorpdfstring{$<$}{<}= 0 или равен 1.\\
+\hline
+\end{DoxyExceptions}
+Проверяет корректность ключа. 
+\begin{DoxyParams}{Аргументы}
+{\em skey} & Ключ шифрования. \\
+\hline
+\end{DoxyParams}
+
+\begin{DoxyExceptions}{Исключения}
+{\em \doxylink{classcipher__error}{cipher\+\_\+error}} & Если ключ невалидный. \\
+\hline
+\end{DoxyExceptions}
+
+
+\doxysubsection{Методы}
+\Hypertarget{classtranspositionCipher_a4e96038dc79648b17ae291e4b89dadb8}\label{classtranspositionCipher_a4e96038dc79648b17ae291e4b89dadb8} 
+\index{transpositionCipher@{transpositionCipher}!decrypt@{decrypt}}
+\index{decrypt@{decrypt}!transpositionCipher@{transpositionCipher}}
+\doxysubsubsection{\texorpdfstring{decrypt()}{decrypt()}}
+{\footnotesize\ttfamily std\+::wstring transposition\+Cipher\+::decrypt (\begin{DoxyParamCaption}\item[{const std\+::wstring \&}]{cipher\+\_\+text }\end{DoxyParamCaption})}
+
+
+
+Расшифровать текст. 
+
+Расшифровать шифротекст.
+
+
+\begin{DoxyParams}{Аргументы}
+{\em cipher\+\_\+text} & Шифротекст. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Возвращает}
+Расшифрованная строка. 
+\end{DoxyReturn}
+
+\begin{DoxyExceptions}{Исключения}
+{\em \doxylink{classcipher__error}{cipher\+\_\+error}} & Если ключ больше или равен длине текста.\\
+\hline
+\end{DoxyExceptions}
+Восстанавливает таблицу, записывая символы по столбцам справа налево, затем читает построчно. 
+\begin{DoxyParams}{Аргументы}
+{\em cipher\+\_\+text} & Шифротекст. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Возвращает}
+Расшифрованная строка. 
+\end{DoxyReturn}
+
+\begin{DoxyExceptions}{Исключения}
+{\em \doxylink{classcipher__error}{cipher\+\_\+error}} & Если ключ \texorpdfstring{$>$}{>}= длины текста. \\
+\hline
+\end{DoxyExceptions}
+\Hypertarget{classtranspositionCipher_a922e21c9b2a16ac2ba41d04038a9f3ad}\label{classtranspositionCipher_a922e21c9b2a16ac2ba41d04038a9f3ad} 
+\index{transpositionCipher@{transpositionCipher}!encrypt@{encrypt}}
+\index{encrypt@{encrypt}!transpositionCipher@{transpositionCipher}}
+\doxysubsubsection{\texorpdfstring{encrypt()}{encrypt()}}
+{\footnotesize\ttfamily std\+::wstring transposition\+Cipher\+::encrypt (\begin{DoxyParamCaption}\item[{const std\+::wstring \&}]{open\+\_\+text }\end{DoxyParamCaption})}
+
+
+
+Зашифровать текст. 
+
+Зашифровать открытый текст.
+
+
+\begin{DoxyParams}{Аргументы}
+{\em open\+\_\+text} & Открытый текст. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Возвращает}
+Зашифрованная строка. 
+\end{DoxyReturn}
+
+\begin{DoxyExceptions}{Исключения}
+{\em \doxylink{classcipher__error}{cipher\+\_\+error}} & Если ключ больше или равен длине текста.\\
+\hline
+\end{DoxyExceptions}
+Записывает текст в таблицу и считывает по столбцам справа налево. 
+\begin{DoxyParams}{Аргументы}
+{\em open\+\_\+text} & Открытый текст. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Возвращает}
+Зашифрованная строка. 
+\end{DoxyReturn}
+
+\begin{DoxyExceptions}{Исключения}
+{\em \doxylink{classcipher__error}{cipher\+\_\+error}} & Если ключ \texorpdfstring{$>$}{>}= длины текста. \\
+\hline
+\end{DoxyExceptions}
+\Hypertarget{classtranspositionCipher_a4f7bc097592cb7519ebd3e82b2ca6b48}\label{classtranspositionCipher_a4f7bc097592cb7519ebd3e82b2ca6b48} 
+\index{transpositionCipher@{transpositionCipher}!getValidCipherText@{getValidCipherText}}
+\index{getValidCipherText@{getValidCipherText}!transpositionCipher@{transpositionCipher}}
+\doxysubsubsection{\texorpdfstring{getValidCipherText()}{getValidCipherText()}}
+{\footnotesize\ttfamily std\+::wstring transposition\+Cipher\+::get\+Valid\+Cipher\+Text (\begin{DoxyParamCaption}\item[{const std\+::wstring \&}]{s }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Проверка шифротекста. 
+
+Проверить шифротекст.
+
+
+\begin{DoxyParams}{Аргументы}
+{\em s} & Исходный шифротекст. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Возвращает}
+Валидный шифротекст. 
+\end{DoxyReturn}
+
+\begin{DoxyExceptions}{Исключения}
+{\em \doxylink{classcipher__error}{cipher\+\_\+error}} & Если текст пуст или содержит недопустимые символы.\\
+\hline
+\end{DoxyExceptions}
+Проверяет, что строка не пустая и состоит только из заглавных букв (пробелы допускаются). 
+\begin{DoxyParams}{Аргументы}
+{\em s} & Исходный шифротекст. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Возвращает}
+Валидный шифротекст. 
+\end{DoxyReturn}
+
+\begin{DoxyExceptions}{Исключения}
+{\em \doxylink{classcipher__error}{cipher\+\_\+error}} & Если текст пуст или содержит строчные буквы/символы. \\
+\hline
+\end{DoxyExceptions}
+\Hypertarget{classtranspositionCipher_a37a82ddea8269cb209ef4652c299b85a}\label{classtranspositionCipher_a37a82ddea8269cb209ef4652c299b85a} 
+\index{transpositionCipher@{transpositionCipher}!getValidOpenText@{getValidOpenText}}
+\index{getValidOpenText@{getValidOpenText}!transpositionCipher@{transpositionCipher}}
+\doxysubsubsection{\texorpdfstring{getValidOpenText()}{getValidOpenText()}}
+{\footnotesize\ttfamily std\+::wstring transposition\+Cipher\+::get\+Valid\+Open\+Text (\begin{DoxyParamCaption}\item[{const std\+::wstring \&}]{s }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Проверка и нормализация открытого текста. 
+
+Проверить и нормализовать открытый текст.
+
+
+\begin{DoxyParams}{Аргументы}
+{\em s} & Исходный текст. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Возвращает}
+Текст только из заглавных букв. 
+\end{DoxyReturn}
+
+\begin{DoxyExceptions}{Исключения}
+{\em \doxylink{classcipher__error}{cipher\+\_\+error}} & Если после очистки текст пуст.\\
+\hline
+\end{DoxyExceptions}
+Оставляет только буквы, переводит в верхний регистр. 
+\begin{DoxyParams}{Аргументы}
+{\em s} & Исходный текст. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Возвращает}
+Валидный текст. 
+\end{DoxyReturn}
+
+\begin{DoxyExceptions}{Исключения}
+{\em \doxylink{classcipher__error}{cipher\+\_\+error}} & Если после очистки текст пуст. \\
+\hline
+\end{DoxyExceptions}
+
+
+Объявления и описания членов классов находятся в файлах\+:\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{transpositionCipher_8h}{transposition\+Cipher.\+h}}\item 
+\mbox{\hyperlink{transpositionCipher_8cpp}{transposition\+Cipher.\+cpp}}\end{DoxyCompactItemize}

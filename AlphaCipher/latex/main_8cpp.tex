@@ -1,0 +1,60 @@
+\doxysection{Файл main.\+cpp}
+\hypertarget{main_8cpp}{}\label{main_8cpp}\index{main.cpp@{main.cpp}}
+
+
+Главный файл программы для тестирования шифра Гронсфельда.  
+
+
+{\ttfamily \#include $<$iostream$>$}\newline
+{\ttfamily \#include $<$clocale$>$}\newline
+{\ttfamily \#include $<$cwctype$>$}\newline
+{\ttfamily \#include "{}mod\+Alpha\+Cipher.\+h"{}}\newline
+Граф включаемых заголовочных файлов для main.\+cpp\+:
+% FIG 0
+\doxysubsubsection*{Функции}
+\begin{DoxyCompactItemize}
+\item 
+void \mbox{\hyperlink{main_8cpp_a174a3ad2734f691a3a74def37fc2649a}{proverka}} (const wstring \&Text, const wstring \&key, bool destruct\+Cipher\+Text=false)
+\begin{DoxyCompactList}\small\item\em Функция для проверки работы шифра. \end{DoxyCompactList}\item 
+int \mbox{\hyperlink{main_8cpp_ae66f6b31b5ad750f1fe042a706a4e3d4}{main}} ()
+\begin{DoxyCompactList}\small\item\em Точка входа в программу. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Подробное описание}
+Главный файл программы для тестирования шифра Гронсфельда. 
+
+Содержит функцию proverka для автоматического тестирования различных сценариев (корректные данные, ошибки, пустые строки). 
+
+\doxysubsection{Функции}
+\Hypertarget{main_8cpp_ae66f6b31b5ad750f1fe042a706a4e3d4}\label{main_8cpp_ae66f6b31b5ad750f1fe042a706a4e3d4} 
+\index{main.cpp@{main.cpp}!main@{main}}
+\index{main@{main}!main.cpp@{main.cpp}}
+\doxysubsubsection{\texorpdfstring{main()}{main()}}
+{\footnotesize\ttfamily int main (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Точка входа в программу. 
+
+\begin{DoxyReturn}{Возвращает}
+Код возврата. 
+\end{DoxyReturn}
+\Hypertarget{main_8cpp_a174a3ad2734f691a3a74def37fc2649a}\label{main_8cpp_a174a3ad2734f691a3a74def37fc2649a} 
+\index{main.cpp@{main.cpp}!proverka@{proverka}}
+\index{proverka@{proverka}!main.cpp@{main.cpp}}
+\doxysubsubsection{\texorpdfstring{proverka()}{proverka()}}
+{\footnotesize\ttfamily void proverka (\begin{DoxyParamCaption}\item[{const wstring \&}]{Text,  }\item[{const wstring \&}]{key,  }\item[{bool}]{destruct\+Cipher\+Text = {\ttfamily false} }\end{DoxyParamCaption})}
+
+
+
+Функция для проверки работы шифра. 
+
+
+\begin{DoxyParams}{Аргументы}
+{\em Text} & Открытый текст. \\
+\hline
+{\em key} & Ключ шифрования. \\
+\hline
+{\em destruct\+Cipher\+Text} & Флаг для намеренного искажения шифротекст. \\
+\hline
+\end{DoxyParams}
